@@ -1,0 +1,1946 @@
+
+/* =====================================
+   ARABICLEARN
+   MAIN STYLESHEET
+===================================== */
+
+
+/* 1. GLOBAL SETTINGS */
+
+:root {
+    --green-dark: #155B3B;
+    --green-main: #23764D;
+    --green-light: #E8F2E9;
+
+    --gold: #C49A45;
+    --gold-light: #F5EBD2;
+
+    --cream: #FAF9F3;
+    --white: #FFFFFF;
+
+    --text-dark: #24372C;
+    --text-muted: #758078;
+
+    --border: #E7E9E1;
+
+    --shadow: 0 5px 20px rgba(21, 91, 59, 0.08);
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+
+    background: var(--cream);
+
+    color: var(--text-dark);
+
+    min-height: 100vh;
+
+    line-height: 1.6;
+}
+
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+.arabic-title,
+.hero-arabic,
+.header-decoration,
+.footer p {
+    font-family: 'Amiri', serif;
+    direction: rtl;
+}
+
+
+/* 2. HEADER */
+
+.header {
+    background: var(--green-dark);
+
+    color: var(--white);
+
+    padding: 18px 6%;
+
+    border-bottom: 3px solid var(--gold);
+}
+
+
+.header-container {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+.brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+.school-logo {
+    width: 52px;
+    height: 52px;
+
+    background: var(--gold-light);
+
+    color: var(--green-dark);
+
+    border: 2px solid var(--gold);
+
+    border-radius: 12px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    flex-shrink: 0;
+}
+
+
+.brand-text h1 {
+    font-size: 23px;
+
+    font-weight: 800;
+
+    letter-spacing: -1px;
+}
+
+
+.brand-text h1 span {
+    color: #E9C77E;
+}
+
+
+.brand-text p {
+    font-size: 10px;
+
+    color: #DCE9DE;
+}
+
+
+.header-decoration {
+    color: #E9C77E;
+
+    font-size: 24px;
+}
+
+
+/* 3. MAIN CONTAINER */
+
+.main-container {
+    width: 100%;
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 25px 6% 55px;
+}
+
+
+/* 4. HERO SECTION */
+
+.hero {
+    background: linear-gradient(
+        125deg,
+        #155B3B,
+        #23764D
+    );
+
+    color: white;
+
+    border-radius: 22px;
+
+    padding: 35px 30px;
+
+    min-height: 230px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    position: relative;
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow);
+}
+
+
+.hero-content {
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 500px;
+}
+
+
+.hero-label {
+    display: inline-block;
+
+    color: #F3D99B;
+
+    font-family: 'Amiri', serif;
+
+    font-size: 22px;
+
+    margin-bottom: 8px;
+}
+
+
+.hero h2 {
+    font-size: clamp(25px, 4vw, 36px);
+
+    line-height: 1.35;
+
+    margin-bottom: 10px;
+}
+
+
+.hero p {
+    font-size: 13px;
+
+    color: #E1EEE4;
+
+    max-width: 400px;
+}
+
+
+.hero-arabic {
+    color: #F0D49A;
+
+    font-size: 28px;
+
+    margin-top: 10px;
+
+    text-align: left;
+
+    direction: rtl;
+
+    width: fit-content;
+}
+
+
+.hero-decoration {
+    position: relative;
+
+    width: 170px;
+
+    height: 170px;
+
+    flex-shrink: 0;
+}
+
+
+.decoration-circle {
+    width: 140px;
+
+    height: 140px;
+
+    border: 3px solid rgba(237, 208, 143, 0.65);
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    position: absolute;
+
+    top: 15px;
+
+    left: 10px;
+
+    background: rgba(255,255,255,0.06);
+}
+
+
+.decoration-circle span {
+    color: #F0D49A;
+
+    font-family: 'Amiri', serif;
+
+    font-size: 90px;
+}
+
+
+.decoration-star {
+    position: absolute;
+
+    right: 5px;
+
+    top: 0;
+
+    color: #EBC779;
+
+    font-size: 30px;
+}
+
+
+.star-two {
+    right: 0;
+
+    top: 120px;
+
+    font-size: 23px;
+}
+
+
+/* 5. NAVIGATION */
+
+.navigation {
+    background: white;
+
+    border: 1px solid var(--border);
+
+    border-radius: 15px;
+
+    padding: 7px;
+
+    display: flex;
+
+    gap: 8px;
+
+    margin: 28px 0;
+}
+
+
+.nav-button {
+    flex: 1;
+
+    padding: 13px 10px;
+
+    border: none;
+
+    background: transparent;
+
+    border-radius: 11px;
+
+    color: var(--text-muted);
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    transition: 0.25s;
+}
+
+
+.nav-button span:first-child {
+    margin-right: 5px;
+}
+
+
+.nav-button.active {
+    background: var(--green-dark);
+
+    color: white;
+
+    box-shadow: 0 3px 10px rgba(21, 91, 59, 0.18);
+}
+
+
+.nav-button:not(.active):hover {
+    background: var(--green-light);
+
+    color: var(--green-dark);
+}
+
+
+/* 6. TAB CONTENT */
+
+.tab-content {
+    display: none;
+
+    animation: fadeIn 0.3s ease;
+}
+
+
+.tab-content.active {
+    display: block;
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* 7. SECTION HEADING */
+
+.section-heading {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 22px;
+}
+
+
+.section-label {
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    color: var(--gold);
+}
+
+
+.section-heading h2 {
+    font-size: 21px;
+
+    margin: 5px 0;
+}
+
+
+.section-heading p {
+    color: var(--text-muted);
+
+    font-size: 12px;
+}
+
+
+.section-icon {
+    font-size: 35px;
+
+    background: var(--gold-light);
+
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    border-radius: 15px;
+}
+
+
+/* 8. CHAPTER CARDS */
+
+.chapter-card {
+    background: white;
+
+    border: 1px solid var(--border);
+
+    border-radius: 18px;
+
+    padding: 22px;
+
+    margin-bottom: 18px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow);
+
+    transition: 0.25s;
+}
+
+
+.chapter-card:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 9px 25px rgba(21, 91, 59, 0.12);
+}
+
+
+.chapter-one {
+    border-left: 5px solid var(--green-main);
+}
+
+
+.chapter-two {
+    border-left: 5px solid var(--gold);
+}
+
+
+.chapter-number {
+    display: inline-block;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    color: var(--green-dark);
+
+    background: var(--green-light);
+
+    padding: 5px 10px;
+
+    border-radius: 20px;
+}
+
+
+.chapter-illustration {
+    position: absolute;
+
+    top: 18px;
+
+    right: 22px;
+
+    font-size: 43px;
+
+    opacity: 0.9;
+}
+
+
+.chapter-info {
+    margin-top: 17px;
+
+    max-width: 80%;
+}
+
+
+.chapter-category {
+    color: var(--gold);
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    font-family: 'Amiri', serif;
+}
+
+
+.chapter-info h3 {
+    color: var(--green-dark);
+
+    font-size: 30px;
+
+    line-height: 1.6;
+
+    margin: 4px 0;
+}
+
+
+.chapter-info h4 {
+    font-size: 14px;
+
+    margin-bottom: 7px;
+}
+
+
+.chapter-info p {
+    color: var(--text-muted);
+
+    font-size: 12px;
+
+    max-width: 550px;
+}
+
+
+/* 9. BUTTONS */
+
+.primary-button {
+    border: none;
+
+    background: var(--green-main);
+
+    color: white;
+
+    padding: 12px 18px;
+
+    border-radius: 10px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    margin-top: 18px;
+
+    transition: 0.2s;
+
+    display: inline-flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+.primary-button:hover {
+    background: var(--green-dark);
+
+    transform: translateY(-2px);
+}
+
+
+.chapter-two .primary-button {
+    background: #A98236;
+}
+
+
+.chapter-two .primary-button:hover {
+    background: #896929;
+}
+
+
+.full-button {
+    width: 100%;
+}
+
+
+.back-button {
+    border: none;
+
+    background: transparent;
+
+    color: var(--green-dark);
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    margin-bottom: 22px;
+
+    padding: 5px 0;
+}
+
+
+/* 10. PRACTICE SECTION */
+
+.practice-container {
+    background: white;
+
+    border: 1px solid var(--border);
+
+    border-radius: 20px;
+
+    padding: 30px 22px;
+
+    text-align: center;
+
+    box-shadow: var(--shadow);
+}
+
+
+.practice-icon {
+    font-size: 50px;
+
+    margin-bottom: 10px;
+}
+
+
+.practice-container h3,
+.practice-container h2 {
+    font-size: 19px;
+
+    color: var(--green-dark);
+
+    margin-bottom: 8px;
+}
+
+
+.practice-container > p {
+    color: var(--text-muted);
+
+    font-size: 12px;
+
+    max-width: 400px;
+
+    margin: auto;
+}
+
+
+.practice-options {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+    margin-top: 25px;
+}
+
+
+.practice-option {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 15px;
+
+    border: 1px solid var(--border);
+
+    background: var(--cream);
+
+    border-radius: 12px;
+
+    text-align: left;
+
+    transition: 0.2s;
+}
+
+
+.practice-option:hover {
+    border-color: var(--green-main);
+
+    background: var(--green-light);
+}
+
+
+.option-emoji {
+    font-size: 28px;
+}
+
+
+.option-info {
+    flex: 1;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+
+.option-info strong {
+    color: var(--text-dark);
+
+    font-size: 13px;
+}
+
+
+.option-info small {
+    color: var(--text-muted);
+
+    font-family: 'Amiri', serif;
+
+    font-size: 15px;
+}
+
+
+.option-arrow {
+    color: var(--gold);
+
+    font-size: 20px;
+}
+
+
+.practice-note {
+    margin-top: 23px;
+
+    padding: 12px;
+
+    background: var(--gold-light);
+
+    border-radius: 10px;
+
+    color: #765B25;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+
+/* 11. DETAIL CHAPTER */
+
+.detail-header {
+    text-align: center;
+
+    background: var(--green-light);
+
+    padding: 30px 15px;
+
+    border-radius: 17px;
+
+    margin-bottom: 20px;
+}
+
+
+.detail-header h2 {
+    color: var(--green-dark);
+
+    font-size: 32px;
+
+    margin: 10px 0;
+}
+
+
+.detail-header p {
+    font-size: 13px;
+
+    color: var(--text-muted);
+}
+
+
+.placeholder-content {
+    text-align: center;
+
+    padding: 45px 20px;
+
+    border: 1px dashed #C8D7C8;
+
+    border-radius: 15px;
+
+    background: white;
+}
+
+
+.placeholder-content span {
+    font-size: 42px;
+}
+
+
+.placeholder-content h3 {
+    font-size: 16px;
+
+    color: var(--green-dark);
+
+    margin: 10px 0;
+}
+
+
+.placeholder-content p {
+    color: var(--text-muted);
+
+    font-size: 12px;
+}
+
+
+/* 12. FOOTER */
+
+.footer {
+    background: var(--green-dark);
+
+    color: white;
+
+    text-align: center;
+
+    padding: 30px 15px;
+
+    border-top: 3px solid var(--gold);
+}
+
+
+.footer h3 {
+    font-size: 20px;
+}
+
+
+.footer p {
+    color: #E9C77E;
+
+    font-size: 23px;
+
+    margin: 5px 0;
+}
+
+
+.footer small {
+    color: #D5E3D7;
+
+    font-size: 10px;
+}
+
+
+.footer-decoration {
+    color: #E9C77E;
+
+    font-size: 20px;
+}
+
+
+.footer-line {
+    width: 50px;
+
+    height: 2px;
+
+    background: var(--gold);
+
+    margin: 18px auto;
+}
+
+
+/* 13. RESPONSIVE DESIGN */
+
+@media (min-width: 700px) {
+
+    .main-container {
+        padding-top: 35px;
+    }
+
+    .chapter-card {
+        padding: 28px;
+    }
+
+    .chapter-info h3 {
+        font-size: 38px;
+    }
+
+    .practice-options {
+        max-width: 550px;
+
+        margin-left: auto;
+
+        margin-right: auto;
+    }
+
+    .hero {
+        padding: 45px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .header {
+        padding: 14px 5%;
+    }
+
+    .school-logo {
+        width: 43px;
+        height: 43px;
+    }
+
+    .brand-text h1 {
+        font-size: 19px;
+    }
+
+    .brand-text p {
+        font-size: 9px;
+    }
+
+    .header-decoration {
+        font-size: 19px;
+    }
+
+    .main-container {
+        padding: 20px 5% 40px;
+    }
+
+    .hero {
+        min-height: 205px;
+
+        padding: 25px 20px;
+
+        border-radius: 17px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    .hero p {
+        font-size: 11px;
+
+        max-width: 220px;
+    }
+
+    .hero-decoration {
+        position: absolute;
+
+        right: -50px;
+
+        opacity: 0.55;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .navigation {
+        margin: 20px 0;
+    }
+
+    .nav-button {
+        font-size: 11px;
+
+        padding: 12px 5px;
+    }
+
+    .section-heading h2 {
+        font-size: 18px;
+    }
+
+    .chapter-card {
+        padding: 17px;
+    }
+
+    .chapter-info {
+        max-width: 90%;
+    }
+
+    .chapter-info h3 {
+        font-size: 25px;
+    }
+
+    .chapter-info h4 {
+        font-size: 12px;
+    }
+
+    .chapter-info p {
+        font-size: 11px;
+    }
+
+    .chapter-illustration {
+        font-size: 32px;
+
+        right: 14px;
+
+        top: 15px;
+    }
+
+    .primary-button {
+        font-size: 11px;
+
+        padding: 11px 14px;
+    }
+
+    .practice-container {
+        padding: 25px 15px;
+    }
+
+}
+
+/* =========================================
+   ARABICLEARN - MODULE DESIGN
+========================================= */
+
+
+/* 1. MODULE NAVIGATION */
+
+.module-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0;
+    padding: 10px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+}
+
+.module-nav-button {
+    flex: 1 1 40%;
+    border: none;
+    background: var(--green-light);
+    color: var(--green-dark);
+    border-radius: 9px;
+    padding: 11px 8px;
+    font-size: 11px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.module-nav-button:hover {
+    background: var(--green-dark);
+    color: white;
+}
+
+
+/* 2. MODULE SECTION */
+
+.module-section {
+    margin: 30px 0;
+    scroll-margin-top: 20px;
+}
+
+.module-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 20px;
+    padding-bottom: 13px;
+    border-bottom: 2px solid var(--gold-light);
+}
+
+.module-section-heading > span {
+    width: 45px;
+    height: 45px;
+    background: var(--green-light);
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+}
+
+.module-section-heading h2 {
+    color: var(--green-dark);
+    font-size: 18px;
+}
+
+.module-section-heading p {
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+
+/* 3. SUBSECTION */
+
+.module-subsection {
+    margin-bottom: 25px;
+}
+
+.subsection-title {
+    font-size: 15px;
+    color: var(--green-dark);
+    margin-bottom: 13px;
+}
+
+
+/* 4. VOCABULARY CARDS */
+
+.vocabulary-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+}
+
+.vocab-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 15px 9px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: 0.2s;
+}
+
+.vocab-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-2px);
+}
+
+.vocab-arabic {
+    font-family: 'Amiri', serif;
+    font-size: 27px;
+    line-height: 1.8;
+    color: var(--green-dark);
+    direction: rtl;
+    unicode-bidi: isolate;
+}
+
+.vocab-meaning {
+    color: var(--text-muted);
+    font-size: 11px;
+    margin: 5px 0 10px;
+}
+
+.sound-button {
+    background: var(--gold-light);
+    color: #765B25;
+    border: none;
+    border-radius: 8px;
+    padding: 7px 10px;
+    font-size: 10px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.sound-button:hover {
+    background: var(--gold);
+    color: white;
+}
+
+.small-sound {
+    flex-shrink: 0;
+    padding: 8px;
+    font-size: 14px;
+}
+
+
+/* 5. ARABIC TEXT */
+
+.arabic-text {
+    font-family: 'Amiri', serif;
+    direction: rtl;
+    unicode-bidi: isolate;
+    line-height: 2;
+    color: var(--green-dark);
+    overflow-wrap: anywhere;
+}
+
+
+/* 6. DIALOG */
+
+.dialog-card {
+    background: white;
+    padding: 17px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    margin-bottom: 18px;
+    box-shadow: var(--shadow);
+}
+
+.dialog-card > .subsection-title {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 10px;
+}
+
+.dialog-line {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 13px 0;
+    border-bottom: 1px solid #F0F0E9;
+}
+
+.dialog-line:last-child {
+    border-bottom: none;
+}
+
+.dialog-number,
+.reading-number {
+    width: 27px;
+    height: 27px;
+    background: var(--green-light);
+    color: var(--green-dark);
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.dialog-text,
+.reading-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.dialog-text .arabic-text {
+    font-size: 21px;
+    margin-bottom: 5px;
+}
+
+.translation {
+    font-size: 11px;
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+
+/* 7. READING */
+
+.reading-card {
+    background: white;
+    padding: 18px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.reading-title {
+    font-size: 27px;
+    text-align: center;
+    padding: 12px 5px 20px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid var(--gold-light);
+}
+
+.reading-line {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 13px 0;
+    border-bottom: 1px solid #F0F0E9;
+}
+
+.reading-line:last-child {
+    border-bottom: none;
+}
+
+.reading-content .arabic-text {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+
+/* 8. GRAMMAR TABLE */
+
+.grammar-card {
+    background: white;
+    padding: 18px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    margin-bottom: 18px;
+    box-shadow: var(--shadow);
+}
+
+.grammar-title {
+    font-size: 26px;
+    text-align: center;
+}
+
+.grammar-subtitle {
+    color: var(--text-muted);
+    font-size: 11px;
+    text-align: center;
+    margin-bottom: 17px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    width: 100%;
+}
+
+.grammar-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 260px;
+}
+
+.grammar-table th {
+    background: var(--green-dark);
+    color: white;
+    padding: 11px 8px;
+    font-size: 11px;
+    text-align: center;
+}
+
+.grammar-table td {
+    padding: 11px 7px;
+    border-bottom: 1px solid var(--border);
+    font-size: 11px;
+    text-align: center;
+}
+
+.grammar-table tr:nth-child(even) {
+    background: var(--green-light);
+}
+
+.grammar-table .arabic-cell {
+    font-family: 'Amiri', serif;
+    font-size: 21px;
+    direction: rtl;
+    unicode-bidi: isolate;
+}
+
+
+/* 9. QUOTE */
+
+.quote-card {
+    text-align: center;
+    background: var(--green-light);
+    border: 1px solid #D5E4D5;
+    border-radius: 16px;
+    padding: 25px 15px;
+    margin: 30px 0 20px;
+}
+
+.quote-icon {
+    color: var(--gold);
+    font-size: 25px;
+}
+
+.quote-arabic {
+    font-size: 29px;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.quote-meaning {
+    color: var(--text-dark);
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+
+/* 10. MODULE PRACTICE BUTTON */
+
+.module-practice-button {
+    padding: 16px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+
+/* 11. RESPONSIVE */
+
+@media (min-width: 600px) {
+
+    .vocabulary-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .module-nav-button {
+        flex: 1;
+        font-size: 12px;
+    }
+
+    .dialog-card,
+    .reading-card,
+    .grammar-card {
+        padding: 24px;
+    }
+
+}
+
+@media (max-width: 360px) {
+
+    .vocabulary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dialog-text .arabic-text,
+    .reading-content .arabic-text {
+        font-size: 19px;
+    }
+
+}
+
+/* =========================================
+   ARABICLEARN - QUIZ DESIGN
+========================================= */
+
+.quiz-container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 18px 15px 35px;
+}
+
+.quiz-header {
+    margin-bottom: 30px;
+}
+
+.quiz-exit {
+    border: none;
+    background: transparent;
+    color: #777;
+    padding: 10px 0;
+    font-weight: 600;
+}
+
+.quiz-progress-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 0 9px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--green-dark);
+}
+
+.quiz-progress {
+    height: 10px;
+    background: #E6E9E1;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#quiz-progress-bar {
+    width: 0%;
+    height: 100%;
+    background: var(--gold);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.question-type {
+    display: inline-block;
+    padding: 8px 13px;
+    border-radius: 20px;
+    background: var(--green-light);
+    color: var(--green-dark);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    margin-bottom: 15px;
+}
+
+.question-title {
+    font-size: 19px;
+    color: var(--green-dark);
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+
+/* AUDIO */
+
+.listening-box {
+    background: var(--green-light);
+    border: 1px solid #D5E4D5;
+    border-radius: 18px;
+    padding: 25px 15px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.listening-icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.audio-main-button {
+    margin-top: 15px;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 12px;
+    background: var(--green-dark);
+    color: white;
+    font-weight: 700;
+}
+
+
+/* PILIHAN JAWABAN */
+
+.answer-options {
+    display: grid;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.answer-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+    padding: 15px;
+    background: white;
+    border: 2px solid var(--border);
+    border-radius: 13px;
+    color: var(--text-dark);
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.answer-option span {
+    width: 28px;
+    height: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--green-light);
+    color: var(--green-dark);
+    border-radius: 8px;
+}
+
+.answer-option.selected {
+    border-color: var(--gold);
+    background: #FFF9E9;
+}
+
+
+/* MEMBACA */
+
+.reading-question-box {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 25px 15px;
+    margin-bottom: 20px;
+}
+
+.question-arabic {
+    font-size: 29px;
+    text-align: center;
+}
+
+
+/* MENULIS */
+
+.writing-box {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 17px;
+}
+
+.writing-box > p {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.selected-words {
+    min-height: 85px;
+    border: 2px dashed var(--gold);
+    border-radius: 12px;
+    margin: 18px 0;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.word-placeholder {
+    font-size: 11px;
+    color: #999;
+}
+
+.word-options {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.word-button,
+.selected-word {
+    font-family: 'Amiri', serif;
+    font-size: 22px;
+    padding: 8px 15px;
+    border: 1px solid var(--green-dark);
+    border-radius: 10px;
+    background: white;
+    color: var(--green-dark);
+}
+
+.word-button:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.selected-word {
+    background: var(--green-light);
+}
+
+
+/* BERBICARA */
+
+.speaking-box {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+}
+
+.speaking-text {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.microphone-button {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    margin: 20px 0;
+    border: none;
+    border-radius: 13px;
+    background: var(--green-dark);
+    color: white;
+    font-weight: 700;
+}
+
+.speech-result {
+    padding: 13px;
+    background: var(--green-light);
+    border-radius: 10px;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+
+/* MEMASANGKAN */
+
+.matching-box {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 17px;
+}
+
+.matching-box > p {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-bottom: 15px;
+}
+
+.matching-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.matching-arabic {
+    font-size: 25px;
+    text-align: center;
+}
+
+.matching-select {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 5px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: white;
+    font-size: 11px;
+}
+
+
+/* TOMBOL */
+
+.secondary-button {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid var(--green-dark);
+    border-radius: 11px;
+    background: white;
+    color: var(--green-dark);
+    font-weight: 700;
+}
+
+.full-button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+
+/* FEEDBACK */
+
+.quiz-feedback {
+    display: none;
+    margin: 20px 0;
+    padding: 18px;
+    border-radius: 13px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.quiz-feedback.correct,
+.quiz-feedback.incorrect {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    animation: feedbackPop 0.3s ease;
+}
+
+.quiz-feedback.correct {
+    background: #E4F5E8;
+    color: #176A39;
+}
+
+.quiz-feedback.incorrect {
+    background: #FFF0E8;
+    color: #9B4B25;
+}
+
+.feedback-icon {
+    font-size: 27px;
+}
+
+@keyframes feedbackPop {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* HASIL LATIHAN */
+
+.quiz-result {
+    text-align: center;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 30px 18px;
+}
+
+.result-trophy {
+    font-size: 70px;
+    margin-bottom: 15px;
+}
+
+.quiz-result h2 {
+    color: var(--green-dark);
+}
+
+.result-subtitle {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin: 10px 0;
+}
+
+.result-score {
+    font-size: 43px;
+    font-weight: 800;
+    color: var(--gold);
+    margin: 20px 0 5px;
+}
+
+
+/* RESPONSIVE */
+
+@media (min-width: 600px) {
+
+    .quiz-container {
+        padding: 30px;
+    }
+
+    .question-title {
+        font-size: 23px;
+    }
+
+    .answer-option {
+        font-size: 15px;
+    }
+
+}
+
+@media (max-width: 360px) {
+
+    .matching-row {
+        grid-template-columns: 1fr;
+    }
+
+    .speaking-text {
+        font-size: 27px;
+    }
+
+}
+
+/* =========================================
+   ARABICLEARN - NYAWA DAN STREAK
+========================================= */
+
+.quiz-game-status {
+    display: flex;
+    gap: 12px;
+    margin: 15px 0 22px;
+}
+
+.game-status-item {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 12px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    color: var(--green-dark);
+}
+
+.game-status-item span {
+    font-size: 21px;
+}
+
+.game-status-item strong {
+    font-size: 18px;
+}
+
+.game-status-item small {
+    font-size: 10px;
+    color: var(--text-muted);
+}
+
+.result-status {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.result-status > div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    padding: 16px 8px;
+    border-radius: 13px;
+    background: var(--green-light);
+    color: var(--green-dark);
+    font-size: 18px;
+}
+
+.result-status strong {
+    font-size: 23px;
+}
+
+.result-status small {
+    font-size: 11px;
+}
+
+.quiz-feedback.correct {
+    border: 1px solid #B5DEC0;
+}
+
+.quiz-feedback.incorrect {
+    border: 1px solid #F0C7B3;
+}
+
+#quiz-next {
+    animation: feedbackPop 0.3s ease;
+}
+
+@media (max-width: 360px) {
+
+    .game-status-item {
+        gap: 4px;
+        padding: 9px 5px;
+    }
+
+    .game-status-item small {
+        font-size: 9px;
+    }
+
+}
